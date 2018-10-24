@@ -8,7 +8,7 @@ PKG_SHA256="ca9648b3add91f598ae8fecdddc18d8e58adc210efff22fd14a3ed39664aa7da"
 PKG_LICENSE="GPL-3.0-or-later"
 PKG_SITE="https://ffmpeg.org"
 PKG_URL="http://ffmpeg.org/releases/ffmpeg-${PKG_VERSION}.tar.xz"
-PKG_DEPENDS_TARGET="toolchain zlib bzip2 openssl speex libxml2"
+PKG_DEPENDS_TARGET="toolchain zlib bzip2 openssl libxml2"
 PKG_LONGDESC="FFmpeg is a complete, cross-platform solution to record, convert and stream audio and video."
 PKG_PATCH_DIRS="postproc libreelec"
 PKG_NO_REFRESH_PATCHES="tools/ffmpeg/gen-patches.sh"
@@ -231,8 +231,8 @@ configure_target() {
               --disable-libmp3lame \
               --disable-libopenjpeg \
               --disable-librtmp \
-              ${PKG_FFMPEG_AV1} \
-              --enable-libspeex \
+              $PKG_FFMPEG_AV1 \
+              --disable-libspeex \
               --disable-libtheora \
               --disable-libvo-amrwbenc \
               --disable-libvorbis \
