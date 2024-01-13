@@ -203,6 +203,9 @@
 # build and install valgrind (yes / no)
   VALGRIND_SUPPORT="${VALGRIND_SUPPORT:-no}"
 
+# include systemd-nspawn support (yes / no)
+  NSPAWN_SUPPORT="no"
+
 # build with NFS support (mounting nfs shares via the OS) (yes / no)
   NFS_SUPPORT="yes"
 
