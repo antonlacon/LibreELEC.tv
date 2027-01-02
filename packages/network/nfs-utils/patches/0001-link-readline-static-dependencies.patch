@@ -1,0 +1,5 @@
+--- a/configure.ac
++++ b/configure.ac
+@@ -282 +282 @@
+-		PKG_CHECK_MODULES(LIBREADLINE, readline)
++		PKG_CHECK_MODULES_STATIC(LIBREADLINE, readline)
